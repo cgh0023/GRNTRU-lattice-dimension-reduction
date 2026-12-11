@@ -1,7 +1,7 @@
 # GRNTRU-lattice-dimension-reduction
-论文“基于环同态的群环 NTRU 格维数约减攻击”中两类群环实际攻击代码
+论文“基于环同态的群环 NTRU 格维数约减攻击”中两类群环实际攻击代码，论文已被《密码学报》接收。
 ***
-Table 2内数据由"Table2"文件夹内sage脚本运行并得出。脚本运行需要FPLLL库支持。
+Z[x,y]/(x^{N_1}+1,y^{N_2}+1)对应数据由"Table2"文件夹内sage脚本运行并得出。脚本运行需要FPLLL库支持。
 
 遍历搜索阶段（对应论文算法一 Step 7–18）在 N2=4 参数下的脚本采用如下实现方式：
 
@@ -25,7 +25,7 @@ Table 2内数据由"Table2"文件夹内sage脚本运行并得出。脚本运行�
 
 (N1,N2)=(128,2)  通用：NTRUXYPowerTwoDirectlyN1282.sage 改进：NTRUXYPowerTwoN1282.sage
 ***
-Table 3内数据由"Table3"文件夹内sage脚本运行并得出。脚本运行需要FPLLL库支持。
+Z<x,y>/(x^N+1,y^2-1,yx-x^{2N-1}y)对应数据由"Table3"文件夹内sage脚本运行并得出。脚本运行需要FPLLL库支持。
 
 ①通用攻击实验时间数据由inversePowerTwo.sage运行得出。
 
